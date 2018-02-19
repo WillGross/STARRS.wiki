@@ -1,6 +1,16 @@
 **Sprint 0:**
 
 **All Tasks:**
+* Make the site default to an https:// connection
+* Refactor code so that reused html segments are referenced, not duplicated
+* Refactor code so all global variables are stored in a logical and centralized file, scalable with changes to the system (fed by database)
+* Integrate the colby wordpress theme
+* Create all of the tables needed for the new database
+* Refactor all current querys to function with the new database design
+* Refactor all current querys to use PDO patterns 
+* Retest software to check for bugs with new implementation or transitional issues.
+* Create a .sql file that can be used to initialize the new database design
+* Remove obsolete tables from database
 * Add a module on the front page of STARRS that clearly shows whether or not the Jitney is running. Must be linked to Jitney to change automatically instead of manually.
 * Fix Jitney tracking map so that it accurately displays where the Jitney is, where it’s going, and how far it is from it’s destination.
 * Transform database into a system that makes inputs and outputs easy and fast to account for new/deleted drivers, additional cars.
