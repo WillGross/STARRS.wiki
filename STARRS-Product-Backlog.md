@@ -4,7 +4,7 @@
 * Make the site default to an https:// connection
 * Refactor code so that reused html segments are referenced, not duplicated
 * Refactor code so all global variables are stored in a logical and centralized file, scalable with changes to the system (fed by database)
-* Integrate the colby wordpress theme
+* Integrate the Colby Wordpress theme
 * Create all of the tables needed for the new database
 * Refactor all current queries to function with the new database design
 * Refactor all current queries to use PDO patterns 
