@@ -23,6 +23,7 @@
 * Create an intuitive UI for security to easily view jitney ridership data
 * Expand UI to include shuttle ridership data
 * Expand UI to include maintenance status of each jitney vehicle
+* Expand UI to allow edits to driver schedule
 * Make database easily updatable so ITS can add/remove vehicles (modify the database)
 * Make Jitney data easy to access in current format
 * Implement Colby login system or route user through Colby authentication
