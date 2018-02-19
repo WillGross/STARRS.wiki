@@ -1,4 +1,4 @@
-**Sprint 0:**
+**Sprint 1:**
 
 **All Tasks:**
 * Make the site default to an https:// connection
