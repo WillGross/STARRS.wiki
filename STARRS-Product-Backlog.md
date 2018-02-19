@@ -18,13 +18,14 @@
 * Create a simple way to add or remove security personnel and give them the proper credentials.
 * Implement Colby’s user authentication system
 * Grant database access to security 
-* Grant editing privileges for the ride request queue to security
-* Deny students access to the database and editing capabilities for the ride request queue 
+* Grant security editing privileges to dispatch page
+* Deny students access to the database and editing capabilities for the dispatch page
 * Create an intuitive UI for security to easily view jitney ridership data
 * Expand UI to include shuttle ridership data
 * Expand UI to include maintenance status of each jitney vehicle
-* Expand UI to allow edits to driver schedule
-* Make database easily updatable so ITS can add/remove vehicles (modify the database)
+* Expand UI to allow security to edit the driver schedule 
+* Expand UI to allow security to edit the drivers
+* Expand UI to allow security to edit the fleet information
 * Make Jitney data easy to access in current format
 * Implement Colby login system or route user through Colby authentication
 * Make use of these permissions to account for three different kinds of users: students, student drivers, and security/ITS admins
