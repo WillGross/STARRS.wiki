@@ -27,10 +27,6 @@
 * Expand UI to allow security to edit the drivers
 * Expand UI to allow security to edit the fleet information
 * Make Jitney data easy to access in current format
-* Implement Colby login system or route user through Colby authentication
-* Make use of these permissions to account for three different kinds of users: students, student drivers, and security/ITS admins
-* Ensure students may only make requests, may not edit existing requests, and do not have any access to the jitney database or the driver schedule (with names)
-* Ensure student drivers may update the request queue without altering the contents of the requests and may report jitney data without directly editing the database; otherwise their permissions should be the same as students
-* Ensure security/ITS admins have access to any and all administration tools available, namely: editing the ride request queue, editing, updating, and accessing the jitney database and rider schedule
+* Consult with ITS on cyber security
 * Add latest jitney data to the database
 * Record the license plate numbers of the jitney and the shuttle
