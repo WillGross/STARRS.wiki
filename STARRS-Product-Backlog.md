@@ -30,3 +30,4 @@
 * Consult with ITS on cyber security
 * Add vehicle information to database
 * Help security input driver information
+* integrate tablet/hotspot gps
