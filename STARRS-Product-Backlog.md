@@ -15,6 +15,11 @@
 * Expand UI to include jitney data from completed rides (time and location stamps)
 * Expand UI to include maintenance status of each jitney vehicle
 * Make database easily updatable so ITS can add/remove vehicles (modify the database)
-* Make Jitney data easy to access in current format 
-
-
+* Make Jitney data easy to access in current format
+* Implement Colby login system or route user through Colby authentication
+* Make use of these permissions to account for three different kinds of users: students, student drivers, and security/ITS admins
+* Ensure students may only make requests, may not edit existing requests, and do not have any access to the jitney database or the driver schedule (with names)
+* Ensure student drivers may update the request queue without altering the contents of the requests and may report jitney data without directly editing the database; otherwise their permissions should be the same as students
+* Ensure security/ITS admins have access to any and all administration tools available, namely: editing the ride request queue, editing, updating, and accessing the jitney database and rider schedule
+* Add latest jitney data to the database
+* Record the license plate numbers of the jitney and the shuttle
