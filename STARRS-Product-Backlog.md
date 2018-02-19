@@ -28,5 +28,5 @@
 * Expand UI to allow security to edit the fleet information
 * Make Jitney data easy to access in current format
 * Consult with ITS on cyber security
-* Add latest jitney data to the database
-* Record the license plate numbers of the jitney and the shuttle
+* Add vehicle information to database
+* Help security input driver information
