@@ -1,11 +1,13 @@
 **Sprint 1:**
-
-**All Tasks:**
 * Make the site default to an https:// connection
-* Refactor code so that reused html segments are referenced, not duplicated
-* Refactor code so all global variables are stored in a logical and centralized file, scalable with changes to the system (fed by database)
 * Integrate the Colby Wordpress theme
 * Create all of the tables needed for the new database
+
+**All Tasks:**
+
+* Refactor code so that reused html segments are referenced, not duplicated
+* Refactor code so all global variables are stored in a logical and centralized file, scalable with changes to the system (fed by database)
+
 * Refactor all current queries to function with the new database design
 * Refactor all current queries to use PDO patterns 
 * Retest software to check for bugs with new implementation or transitional issues.
